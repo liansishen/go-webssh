@@ -636,4 +636,4 @@ Herdr 在 SSH 场景使用 OSC 52 传递复制内容。请在 WebSSH 设置中�
 
 ## License
 
-本项目采用 [MIT License](./LICENSE) 开源。
+本项目采用 [MITNC-1.0 License](./LICENSE)（`LicenseRef-MITNC-1.0`）发布。
